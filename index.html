@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Course Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <div class="form-header">
+            <h1>Student Registration Form</h1>
+            <p>Online Application Portal — BCSL504 Web Technology Lab</p>
+        </div>
+
+        <form id="regForm" action="submit.php" method="POST" novalidate>
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="fullName">Full Name *</label>
+                    <input type="text" id="fullName" name="fullName" placeholder="e.g., Tanmay T V">
+                    <span class="error-msg" id="nameError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="usn">USN / Roll Number *</label>
+                    <input type="text" id="usn" name="usn" placeholder="e.g., 4PM24CS160">
+                    <span class="error-msg" id="usnError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" placeholder="example@domain.com">
+                    <span class="error-msg" id="emailError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number">
+                    <span class="error-msg" id="phoneError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="dob">Date of Birth *</label>
+                    <input type="date" id="dob" name="dob">
+                    <span class="error-msg" id="dobError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="course">Program / Branch *</label>
+                    <select id="course" name="course">
+                        <option value="">-- Select Branch --</option>
+                        <option value="Computer Science & Engineering">Computer Science & Engineering</option>
+                        <option value="Information Science & Engineering">Information Science & Engineering</option>
+                        <option value="Electronics & Communication">Electronics & Communication</option>
+                        <option value="Mechanical Engineering">Mechanical Engineering</option>
+                    </select>
+                    <span class="error-msg" id="courseError"></span>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Gender *</label>
+                <div class="inline-options">
+                    <label><input type="radio" name="gender" value="Male"> Male</label>
+                    <label><input type="radio" name="gender" value="Female"> Female</label>
+                    <label><input type="radio" name="gender" value="Other"> Other</label>
+                </div>
+                <span class="error-msg" id="genderError"></span>
+            </div>
+
+            <div class="form-group">
+                <label>Technical Interests</label>
+                <div class="inline-options">
+                    <label><input type="checkbox" name="skills[]" value="Web Development"> Web Dev</label>
+                    <label><input type="checkbox" name="skills[]" value="AI / ML"> AI / ML</label>
+                    <label><input type="checkbox" name="skills[]" value="Cloud Computing"> Cloud</label>
+                    <label><input type="checkbox" name="skills[]" value="Cybersecurity"> Cybersecurity</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="address">Permanent Address *</label>
+                <textarea id="address" name="address" rows="3" placeholder="Enter your full address"></textarea>
+                <span class="error-msg" id="addressError"></span>
+            </div>
+
+            <button type="submit" class="btn-submit">Submit Application</button>
+        </form>
+    </div>
+</body>
+</html>
