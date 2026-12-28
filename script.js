@@ -1,4 +1,4 @@
-const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxCe9bNRqS5CEc0KRUG-tG9CGLQAdbee0Hhg0dfzTzu6ZeeX7Tcz6UTYYlcEMqyTJzG/exec";
+const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbw6QKvL57Dgz5DkqCujXK2taFqxEJ55YfjAn1hwAeFQ-inzKrKvL3pYeRyxqAboIoCU/exec";
 
 $(document).ready(function () {
     $('#regForm').on('submit', async function (e) {
@@ -68,12 +68,13 @@ $(document).ready(function () {
             phone, dob, gender, course, skills, address
         };
 
+        const formData = new URLSearchParams(payload);
+
         try {
             await fetch(GOOGLE_SCRIPT_URL, {
                 method: 'POST',
                 mode: 'no-cors',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify(payload)
+                body: formData
             });
 
             $('.container').html(`
