@@ -1,4 +1,4 @@
-const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwUigOPUkuPgcGg8CdL97QiEoQi5yTDA6zFZHoPqiFPx7_RfXGhK9hOhyu4tgiGouor/exec";
+const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxCe9bNRqS5CEc0KRUG-tG9CGLQAdbee0Hhg0dfzTzu6ZeeX7Tcz6UTYYlcEMqyTJzG/exec";
 
 $(document).ready(function () {
     $('#regForm').on('submit', async function (e) {
